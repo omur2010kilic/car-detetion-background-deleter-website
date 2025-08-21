@@ -1,0 +1,1 @@
+Bu website ile araç fotoğraflarının arka planini silebilirsiniz.
